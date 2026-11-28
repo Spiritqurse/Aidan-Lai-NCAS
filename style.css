@@ -374,6 +374,51 @@ p {
   line-height: 1.05;
 }
 
+/* ---------- NCAS Executive Summary ---------- */
+.summary-card {
+  max-width: 920px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.summary-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary-badge {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 999px;
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+}
+
+.summary-type {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.summary-copy {
+  max-width: 76ch;
+}
+
+.summary-copy p {
+  margin: 0 0 1rem;
+}
+
+.summary-copy p:last-child {
+  margin-bottom: 0;
+}
+
 /* ---------- Projects ---------- */
 .projects {
   display: grid;
