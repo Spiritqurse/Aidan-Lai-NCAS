@@ -559,6 +559,34 @@ p {
   gap: 3rem;
 }
 
+/* Scrollable PDF resume preview; the skills pills to the right are unchanged. */
+.resume-column {
+  min-width: 0;
+}
+
+.resume-preview {
+  width: 100%;
+  height: 520px;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.resume-preview iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.resume-open {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
 .bio p {
   max-width: 60ch;
   margin: 0 0 1rem;
