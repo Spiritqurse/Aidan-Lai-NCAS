@@ -467,6 +467,12 @@ p {
   object-fit: contain;
 }
 
+/* Shrink only the BagIt image while preserving its aspect ratio. */
+.bagit-image {
+  transform: scale(0.85);
+  transform-origin: center center;
+}
+
 /* Slightly shorter, more focused crop for the We-Fit photo only. */
 .wefit-image {
   width: min(100%, 298px);
