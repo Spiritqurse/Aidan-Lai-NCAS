@@ -54,7 +54,7 @@
       <nav class="nav" aria-label="Main">
         <ul>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#about">Résumé</a></li>
+          <li><a href="#about">Resume</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -236,17 +236,17 @@
     <!-- About -->
     <section class="section" id="about">
       <div class="container">
-        <p class="section-label">03 / Résumé</p>
-        <h2>Résumé &amp; Skills</h2>
+        <p class="section-label">03 / Resume</p>
+        <h2>Resume &amp; Skills</h2>
 
         <div class="about-grid">
           <!-- RESUME PDF: upload a new version of this file with the same name to update the preview. -->
           <div class="resume-column">
-            <div class="resume-preview" aria-label="Scrollable résumé preview">
-              <canvas class="resume-page" id="resume-page" role="img" aria-label="Page one of Aidan Lai's résumé" style="display: none;"></canvas>
-              <p class="resume-status" id="resume-status">Loading résumé preview…</p>
+            <div class="resume-preview" aria-label="Scrollable resume preview">
+              <canvas class="resume-page" id="resume-page" role="img" aria-label="Page one of Aidan Lai's resume" style="display: none;"></canvas>
+              <p class="resume-status" id="resume-status">Loading resume preview…</p>
             </div>
-            <a class="resume-open" href="Aidan%20Lai%20NCAS%20resume.pdf?v=single-page-20261128" target="_blank" rel="noopener noreferrer">Open Full Résumé ↗</a>
+            <a class="resume-open" href="Aidan%20Lai%20NCAS%20resume.pdf?v=single-page-20261128" target="_blank" rel="noopener noreferrer">Open Full Resume ↗</a>
           </div>
 
           <div class="skills">
@@ -302,7 +302,7 @@
       const status = document.getElementById("resume-status");
       if (!container || !canvas || !status) return;
       if (!window.pdfjsLib) {
-        status.textContent = "Preview unavailable. Use Open Full Résumé below.";
+        status.textContent = "Preview unavailable. Use Open Full Resume below.";
         return;
       }
       try {
@@ -329,8 +329,8 @@
         canvas.style.display = "block";
         status.style.display = "none";
       } catch (error) {
-        status.textContent = "Preview unavailable. Use Open Full Résumé below.";
-        console.error("Résumé PDF preview failed:", error);
+        status.textContent = "Preview unavailable. Use Open Full Resume below.";
+        console.error("Resume PDF preview failed:", error);
       }
     });
   </script>
