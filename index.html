@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=resume-embed-20261128">
+  <link rel="stylesheet" href="style.css?v=resume-single-page-20261128">
 </head>
 <body>
 
@@ -242,14 +242,11 @@
         <div class="about-grid">
           <!-- RESUME PDF: upload a new version of this file with the same name to update the preview. -->
           <div class="resume-column">
-            <div class="resume-preview">
-              <iframe
-                src="Aidan%20Lai%20NCAS%20resume.pdf#view=FitH"
-                title="Aidan Lai resume PDF"
-                loading="lazy">
-              </iframe>
+            <div class="resume-preview" aria-label="Scrollable résumé preview">
+              <canvas class="resume-page" id="resume-page" role="img" aria-label="Page one of Aidan Lai's résumé" style="display: none;"></canvas>
+              <p class="resume-status" id="resume-status">Loading résumé preview…</p>
             </div>
-            <a class="resume-open" href="Aidan%20Lai%20NCAS%20resume.pdf" target="_blank" rel="noopener noreferrer">Open Full Résumé ↗</a>
+            <a class="resume-open" href="Aidan%20Lai%20NCAS%20resume.pdf?v=single-page-20261128" target="_blank" rel="noopener noreferrer">Open Full Résumé ↗</a>
           </div>
 
           <div class="skills">
@@ -295,6 +292,48 @@
       <p>© 2026 Aidan Lai</p>
     </div>
   </footer>
+
+  <!-- Render only page 1 in a scrollable canvas, avoiding browser PDF toolbars and thumbnail panes. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script defer>
+    document.addEventListener("DOMContentLoaded", async function () {
+      const container = document.querySelector(".resume-preview");
+      const canvas = document.getElementById("resume-page");
+      const status = document.getElementById("resume-status");
+      if (!container || !canvas || !status) return;
+      if (!window.pdfjsLib) {
+        status.textContent = "Preview unavailable. Use Open Full Résumé below.";
+        return;
+      }
+      try {
+        pdfjsLib.GlobalWorkerOptions.workerSrc =
+          "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        const documentTask = pdfjsLib.getDocument("Aidan%20Lai%20NCAS%20resume.pdf?v=single-page-20261128");
+        const pdf = await documentTask.promise;
+        const page = await pdf.getPage(1);
+        const baseViewport = page.getViewport({ scale: 1 });
+        const targetWidth = container.clientWidth * 1.06;
+        const viewport = page.getViewport({ scale: targetWidth / baseViewport.width });
+        const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(viewport.width * pixelRatio);
+        canvas.height = Math.round(viewport.height * pixelRatio);
+        canvas.style.width = viewport.width + "px";
+        canvas.style.height = viewport.height + "px";
+        canvas.style.marginLeft = (container.clientWidth - viewport.width) / 2 + "px";
+        const context = canvas.getContext("2d");
+        await page.render({
+          canvasContext: context,
+          viewport: viewport,
+          transform: pixelRatio === 1 ? null : [pixelRatio, 0, 0, pixelRatio, 0, 0]
+        }).promise;
+        canvas.style.display = "block";
+        status.style.display = "none";
+      } catch (error) {
+        status.textContent = "Preview unavailable. Use Open Full Résumé below.";
+        console.error("Résumé PDF preview failed:", error);
+      }
+    });
+  </script>
 
 </body>
 </html>
