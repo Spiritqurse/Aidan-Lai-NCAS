@@ -467,6 +467,15 @@ p {
   object-fit: contain;
 }
 
+/* Slightly shorter, more focused crop for the We-Fit photo only. */
+.wefit-image {
+  width: min(100%, 314px);
+  height: 370px;
+  max-height: none;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
 .project {
   display: flex;
   flex-direction: column;
