@@ -557,57 +557,6 @@ p {
   font-weight: 600;
 }
 
-
-/* Trial layout: expand project area and scale original images proportionally.
-   Restore previous sizing by reverting this commit to 76df52843930b3e28c872fac3dfd374ffb9a135d. */
-#projects .container {
-  width: min(100% - 2.5rem, 1250px);
-}
-
-#projects .project-row {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
-  gap: 1.75rem;
-}
-
-#projects .project-image-slot {
-  position: relative;
-  align-self: stretch;
-  min-width: 0;
-  min-height: 0;
-  overflow: hidden;
-}
-
-#projects .project-image-slot > .project-image {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  max-height: none;
-  object-fit: contain;
-  object-position: center;
-}
-
-/* Make only project photos 2 and 3 20% smaller, centered without distortion. */
-#projects .project-image-slot > .project-image.wefit-image,
-#projects .project-image-slot > .project-image.bagit-image {
-  inset: 10%;
-  width: 80%;
-  height: 80%;
-}
-
-@media (max-width: 760px) {
-  #projects .project-row {
-    grid-template-columns: 1fr;
-    gap: 1.1rem;
-  }
-
-  #projects .project-image-slot {
-    width: 100%;
-    height: 340px;
-  }
-}
-
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
