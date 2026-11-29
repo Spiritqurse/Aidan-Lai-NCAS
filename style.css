@@ -588,6 +588,14 @@ p {
   object-position: center;
 }
 
+/* Make only project photos 2 and 3 20% smaller, centered without distortion. */
+#projects .project-image-slot > .project-image.wefit-image,
+#projects .project-image-slot > .project-image.bagit-image {
+  inset: 10%;
+  width: 80%;
+  height: 80%;
+}
+
 @media (max-width: 760px) {
   #projects .project-row {
     grid-template-columns: 1fr;
