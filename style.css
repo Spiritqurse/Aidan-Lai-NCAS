@@ -535,6 +535,11 @@ p {
   color: var(--muted);
 }
 
+/* Leave about two lines of breathing room before each NASA/JPL connection. */
+.project p.project-nasa-alignment {
+  margin-top: 2rem;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
