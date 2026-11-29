@@ -39,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Silkscreen&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=wefit-bagit-80percent-20261129">
+  <link rel="stylesheet" href="style.css?v=numbered-references-20261129">
 </head>
 <body>
 
@@ -133,9 +133,9 @@
 
           <!-- EDIT: EXECUTIVE SUMMARY — replace the placeholder below with your 250-word summary. -->
           <div class="summary-copy">
-            <p>My current career goal is to become a JPL Robotics Systems Engineer II. The minimum requirements for this role include having a bachelor's degree in one of various STEM areas including mechanical engineering, as well as three years of related robotics experience and development of engineering skills. The role also requires hands-on experience with robotic arms, autonomous navigation, Python and the integration of hardware and software.</p>
+            <p>My current career goal is to become a JPL Robotics Systems Engineer II. The minimum requirements for this role include having a bachelor's degree in one of various STEM areas including mechanical engineering, as well as three years of related robotics experience and development of engineering skills. The role also requires hands-on experience with robotic arms, autonomous navigation, Python and the integration of hardware and software.<sup class="source-citation"><a href="#reference-1" aria-label="Reference 1">[1]</a><a href="#reference-2" aria-label="Reference 2">[2]</a><a href="#reference-5" aria-label="Reference 5">[5]</a></sup></p>
             <p>At Irvine Valley College, I challenged myself as the first student to take Physics 4A (mechanics) and 4B (electromagnetism) concurrently while maintaining a 4.0 GPA. I also completed coursework in multivariable calculus, differential equations, linear algebra, CAD, MATLAB, and C++ to strengthen my foundation in STEM. Balancing this rigorous coursework with extracurricular commitments strengthened my analytical problem-solving and ability to make decisions under pressure—skills I hope to apply at JPL when planning robotic arm movements, analyzing rover telemetry, and troubleshooting robotic systems.</p>
-            <p>After discovering NASA’s EELS and CADRE projects, I became fascinated by autonomous robots that can explore environments difficult or unsafe for humans to reach. My experience in robotics competitions and developing IMU-based devices has shown me how sensing and mechanical design work together. EELS’s adaptable mobility and CADRE’s coordinated lunar rovers reflect the engineering challenges I enjoy tackling: integrating sensors, mechanical systems, and software into reliable robots. I hope to contribute to projects like these at JPL, applying my experience while learning new approaches to robotic mobility and navigation.</p>
+            <p>After discovering NASA’s EELS and CADRE projects, I became fascinated by autonomous robots that can explore environments difficult or unsafe for humans to reach. My experience in robotics competitions and developing IMU-based devices has shown me how sensing and mechanical design work together. EELS’s adaptable mobility and CADRE’s coordinated lunar rovers reflect the engineering challenges I enjoy tackling: integrating sensors, mechanical systems, and software into reliable robots.<sup class="source-citation"><a href="#reference-3" aria-label="Reference 3">[3]</a><a href="#reference-4" aria-label="Reference 4">[4]</a></sup> I hope to contribute to projects like these at JPL, applying my experience while learning new approaches to robotic mobility and navigation.</p>
           </div>
         </div>
       </div>
@@ -161,7 +161,7 @@
               <div class="project-body">
                 <h3><a href="https://docs.google.com/presentation/d/1HLMhcb6iVv8-jtYRjYJ9anOTzCZwXmMXd8qPkwp1Ba4/edit?usp=sharing">Dental Implant Drill Attachment ↗</a></h3>
                 <p>To make dental implants more affordable and dental surgery precise, I led a five-person team through four months of research. We built and tested a CAD-designed handpiece with a BNO055 IMU and LED angle feedback. The IMU measured the drill's orientation while LEDs guided its angle, aiming to reduce reliance on costly custom guides. Our prototype earned 2nd place among 60+ teams at UC Berkeley’s BioEHSC.</p>
-                <p class="project-nasa-alignment">Designing precise IMU feedback and compact mechanisms sparked my interest in robotic manipulation. JPL robotic arms also need reliable sensing and positioning. Both applications require translating sensor readings into precise physical movements, where even small positioning errors matter. I hope to apply my sensor-integration and prototyping skills to instrument placement and rover sample collection in space.</p>
+                <p class="project-nasa-alignment">Designing precise IMU feedback and compact mechanisms sparked my interest in robotic manipulation. JPL robotic arms also need reliable sensing and positioning.<sup class="source-citation"><a href="#reference-2" aria-label="Reference 2">[2]</a></sup> Both applications require translating sensor readings into precise physical movements, where even small positioning errors matter. I hope to apply my sensor-integration and prototyping skills to instrument placement and rover sample collection in space.</p>
                 <ul class="tags">
                   <li>BNO055 IMU</li>
                   <li>LED Feedback</li>
@@ -189,7 +189,7 @@
               <div class="project-body">
                 <h3><a href="https://devpost.com/software/wefit-oxpzmh">We-Fit Wearable Motion Controller ↗</a></h3>
                 <p>To make exercise more engaging, my team and I built We-Fit, a wearable game controller. I integrated an ESP32 and BNO055 IMU, calibrated motion tracking, and sent signals via BLE to game software. We mapped the sensor data to real-time movement in an endless-runner game, refining the controls through testing. Our prototype won 2nd in Entertainment among 140+ competitors from 25+ colleges at OCC Hacks.</p>
-                <p class="project-nasa-alignment">Making motion control responsive taught me to connect sensors, embedded code, and wireless signals. JPL’s CADRE autonomous lunar rovers also depend on integrated sensing and communication. Constantly calibrating motion thresholds helped me understand why consistent sensor readings matter in order to ensure robots respond predictably. I’m excited to build on these skills through rover navigation and feedback control.</p>
+                <p class="project-nasa-alignment">Making motion control responsive taught me to connect sensors, embedded code, and wireless signals. JPL’s CADRE autonomous lunar rovers also depend on integrated sensing and communication.<sup class="source-citation"><a href="#reference-3" aria-label="Reference 3">[3]</a></sup> Constantly calibrating motion thresholds helped me understand why consistent sensor readings matter in order to ensure robots respond predictably. I’m excited to build on these skills through rover navigation and feedback control.</p>
                 <ul class="tags">
                   <li>ESP32</li>
                   <li>BNO055 IMU</li>
@@ -217,7 +217,7 @@
               <div class="project-body">
                 <h3><a href="https://devpost.com/software/bag-it-rw816p">BagIt Smart Shopping Bag ↗</a></h3>
                 <p>At Cal Hacks (2,500+ participants), I helped build BagIt to simplify checkout by detecting items added or removed. I designed its CAD enclosure and camera mount, integrated a Jetson Orin Nano, and supported YOLOv8n/TensorRT detection. The camera supplied live frames for on-device inference, allowing the system to recognize additions and removals without scanning each item. Our demo updated an Android cart via BLE and payment was simulated.</p>
-                <p class="project-nasa-alignment">BagIt showed me how camera placement, embedded AI, and mechanical packaging shape real-time perception. JPL’s CADRE rovers also use complex vision software to understand their surroundings. Processing camera data efficiently with few supplies introduced me to the challenge of making timely decisions with limited resources. I hope to apply my experience in hardware-software integration to more reliable planetary rover navigation.</p>
+                <p class="project-nasa-alignment">BagIt showed me how camera placement, embedded AI, and mechanical packaging shape real-time perception. JPL’s CADRE rovers also use complex vision software to understand their surroundings.<sup class="source-citation"><a href="#reference-3" aria-label="Reference 3">[3]</a></sup> Processing camera data efficiently with few supplies introduced me to the challenge of making timely decisions with limited resources. I hope to apply my experience in hardware-software integration to more reliable planetary rover navigation.</p>
                 <ul class="tags">
                   <li>Jetson Orin Nano</li>
                   <li>YOLOv8n</li>
@@ -285,6 +285,23 @@
           <!-- EDIT: EMAIL (change it in both spots on this line) -->
           <a class="email-link" href="mailto:aidanqlai123@gmail.com">aidanqlai123@gmail.com</a>
         </div>
+      </div>
+    </section>
+
+    <!-- References: numbered links correspond to the superscript citations above. -->
+    <section class="section references-section" id="references" aria-labelledby="references-heading">
+      <div class="container">
+        <p class="section-label">05 / References</p>
+        <h2 id="references-heading">References</h2>
+        <ol class="references-list">
+          <li id="reference-1"><span class="reference-number" aria-hidden="true">[1]</span><a href="https://www.onetonline.org/link/summary/17-2199.08" target="_blank" rel="noopener noreferrer">O*NET OnLine — Robotics Engineers (17-2199.08)</a></li>
+          <li id="reference-2"><span class="reference-number" aria-hidden="true">[2]</span><a href="https://www-robotics.jpl.nasa.gov/what-we-do/charter/" target="_blank" rel="noopener noreferrer">JPL — Mobility and Robotic Systems Section Charter</a></li>
+          <li id="reference-3"><span class="reference-number" aria-hidden="true">[3]</span><a href="https://www.jpl.nasa.gov/missions/cadre/" target="_blank" rel="noopener noreferrer">JPL — CADRE: Cooperative Autonomous Distributed Robotic Exploration</a></li>
+          <li id="reference-4"><span class="reference-number" aria-hidden="true">[4]</span><a href="https://www.jpl.nasa.gov/robotics-at-jpl/eels/" target="_blank" rel="noopener noreferrer">JPL — EELS: Exobiology Extant Life Surveyor</a></li>
+          <li id="reference-5"><span class="reference-number" aria-hidden="true">[5]</span><a href="https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/" target="_blank" rel="noopener noreferrer">NASA — Fundamentals of Systems Engineering</a></li>
+          <li id="reference-6"><span class="reference-number" aria-hidden="true">[6]</span><a href="https://www.nasa.gov/careers/engineering/" target="_blank" rel="noopener noreferrer">NASA — Careers in Engineering</a></li>
+          <li id="reference-7"><span class="reference-number" aria-hidden="true">[7]</span><a href="https://www.nasa.gov/careers/how-to-apply/" target="_blank" rel="noopener noreferrer">NASA — Careers: How to Apply</a></li>
+        </ol>
       </div>
     </section>
 

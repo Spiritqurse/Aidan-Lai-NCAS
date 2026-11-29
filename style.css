@@ -707,6 +707,77 @@ p {
   text-decoration-color: var(--ink);
 }
 
+
+/* ---------- Numbered source citations and references ---------- */
+.source-citation {
+  margin-left: 0.16em;
+  font-size: 0.67em;
+  font-weight: 700;
+  line-height: 0;
+  white-space: nowrap;
+  vertical-align: super;
+}
+
+.source-citation a {
+  color: var(--accent-text);
+  text-decoration: none;
+}
+
+.source-citation a + a {
+  margin-left: 0.2em;
+}
+
+.source-citation a:hover {
+  text-decoration: underline;
+}
+
+.references-section .container {
+  padding-block: 2.5rem 3rem;
+}
+
+.references-section .section-label {
+  font-size: 1rem;
+}
+
+.references-section h2 {
+  margin-bottom: 1.2rem;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.references-list {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 920px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.references-list li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  scroll-margin-top: 1.5rem;
+}
+
+.reference-number {
+  color: var(--muted);
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+}
+
+.references-list a {
+  overflow-wrap: anywhere;
+}
+
+.references-list li:target {
+  background: var(--accent-soft);
+  border-radius: 0.35rem;
+}
+
 /* ---------- Footer ---------- */
 .site-footer .container {
   display: flex;
