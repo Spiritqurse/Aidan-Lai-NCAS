@@ -580,6 +580,13 @@ p {
   object-position: left center;
 }
 
+/* Projects 2 and 3 only: 20% proportional reduction, centered in place. */
+#projects .project-image-slot > .project-image.wefit-image,
+#projects .project-image-slot > .project-image.bagit-image {
+  transform: scale(0.8);
+  transform-origin: center center;
+}
+
 /* When the project layout stacks, give the image its own height so it remains
    visible beneath its description. */
 @media (max-width: 760px) {
